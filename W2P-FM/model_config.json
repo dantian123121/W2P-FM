@@ -1,0 +1,53 @@
+{
+  "history_len": [
+    24,
+    72,
+    72
+  ],
+  "prediction_len": [
+    6,
+    24,
+    168
+  ],
+  "climate_features": [
+    "u100",
+    "v100",
+    "t2m",
+    "d2m",
+    "sp",
+    "ssrd"
+  ],
+  "d_model": 128,
+  "n_heads": 16,
+  "num_layers": 3,
+  "dropout": 0.15,
+  "patch_len": 6,
+  "time_mask": 1,
+  "class_mask": 1,
+  "time_branch_enable": 0,
+  "feature_branch_enable": 1,
+  "sim_branch_enable": 0,
+  "use_variable_aware_ffn": 1,
+  "ffn_fusion_mode": "concat_linear",
+  "ffn_branch_mask": "110110",
+  "attn_is_gated": 1,
+  "future_power_fill_mode": "zero",
+  "weather_fusion_mode": "var_token_query",
+  "use_satellite_features": 1,
+  "use_alphaearth_features": 1,
+  "use_station_static_features": 1,
+  "vision_backbone": "GeoRSCLIP_3",
+  "satellite_grid_level": 2,
+  "image_token_mode": "compact_flatten",
+  "image_class_embed_dim": 16,
+  "georsclip_num_classes": 5,
+  "alphaearth_feature_dim": 64,
+  "station_static_dim": 3,
+  "static_fusion_mode": "cross_attn",
+  "static_fusion_layers": 1,
+  "static_fusion_scale": 0.01,
+  "memory_decay_rate_init": 0.4,
+  "non_norm": 1,
+  "use_time_mask": 0,
+  "history_relation_token_enable": 1
+}

@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "normalization": "standardization",
+  "climate_features": [
+    "u100",
+    "v100",
+    "t2m",
+    "d2m",
+    "sp",
+    "ssrd"
+  ],
+  "station_static_feature_columns": [
+    "capacity",
+    "elevation_m",
+    "terrain_tpi_1000m"
+  ],
+  "scalers": {
+    "u100": {
+      "mean": -3.47113929243374,
+      "std": 4.746684713053454
+    },
+    "v100": {
+      "mean": 1.3834185361452203,
+      "std": 3.628715119758562
+    },
+    "t2m": {
+      "mean": 294.6858278074975,
+      "std": 8.211734386674584
+    },
+    "d2m": {
+      "mean": 288.5391998702013,
+      "std": 8.17611557936312
+    },
+    "sp": {
+      "mean": 97486.4443817231,
+      "std": 4058.766365549605
+    },
+    "ssrd": {
+      "mean": 218.87035571971683,
+      "std": 300.0088516401849
+    }
+  },
+  "station_static_scalers": {
+    "elevation_m": {
+      "iqr": 1054.9879999999998,
+      "median": 357.049
+    },
+    "terrain_tpi_1000m": {
+      "iqr": 14.888000000000002,
+      "median": 0.243
+    }
+  },
+  "station_static_impute_values": {
+    "global": {
+      "capacity": 57.725,
+      "elevation_m": 357.049,
+      "terrain_tpi_1000m": 0.243
+    },
+    "by_station": {
+      "dataset_001::site_001": {
+        "capacity": 2.05,
+        "elevation_m": 141.609,
+        "terrain_tpi_1000m": -6.702
+      },
+      "dataset_002::site_001": {
+        "capacity": 0.9,
+        "elevation_m": 3.744,
+        "terrain_tpi_1000m": -1.464
+      },
+      "dataset_002::site_002": {
+        "capacity": 0.9,
+        "elevation_m": 3.744,
+        "terrain_tpi_1000m": -1.464
+      },
+      "dataset_002::site_003": {
+        "capacity": 0.9,
+        "elevation_m": 3.744,
+        "terrain_tpi_1000m": -1.464
+      },
+      "dataset_002::site_004": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_005": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_006": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_007": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_008": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_009": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_010": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_011": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_012": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_013": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_014": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_015": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_016": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_017": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_018": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_019": {
+        "capacity": 0.8,
+        "elevation_m": 41.908,
+        "terrain_tpi_1000m": 12.477
+      },
+      "dataset_002::site_020": {
+        "capacity": 2.05,
+        "elevation_m": 210.1525,
+        "terrain_tpi_1000m": 7.5325
+      },
+      "dataset_002::site_021": {
+        "capacity": 2.05,
+        "elevation_m": 210.1525,
+        "terrain_tpi_1000m": 7.5325
+      },
+      "dataset_002::site_022": {
+        "capacity": 2.05,
+        "elevation_m": 210.1525,
+        "terrain_tpi_1000m": 7.5325
+      },
+      "dataset_002::site_023": {
+        "capacity": 2.05,
+        "elevation_m": 210.1525,
+        "terrain_tpi_1000m": 7.5325
+      },
+      "dataset_002::site_024": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_025": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_026": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_027": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_028": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_029": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_030": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_031": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_032": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_033": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_034": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_035": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_036": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_037": {
+        "capacity": 131.2,
+        "elevation_m": 323.376,
+        "terrain_tpi_1000m": 3.34
+      },
+      "dataset_002::site_038": {
+        "capacity": 70.8,
+        "elevation_m": 488.972,
+        "terrain_tpi_1000m": -2.107
+      },
+      "dataset_002::site_039": {
+        "capacity": 70.8,
+        "elevation_m": 488.972,
+        "terrain_tpi_1000m": -2.107
+      },
+      "dataset_002::site_040": {
+        "capacity": 70.8,
+        "elevation_m": 488.972,
+        "terrain_tpi_1000m": -2.107
+      },
+      "dataset_002::site_041": {
+        "capacity": 70.8,
+        "elevation_m": 488.972,
+        "terrain_tpi_1000m": -2.107
+      },
+      "dataset_002::site_042": {
+        "capacity": 70.8,
+        "elevation_m": 488.972,
+        "terrain_tpi_1000m": -2.107
+      },
+      "dataset_002::site_043": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_044": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_045": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_046": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_047": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_048": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_049": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_050": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_051": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_052": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_053": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_054": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_055": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_056": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_057": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_058": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_059": {
+        "capacity": 50.0,
+        "elevation_m": 1437.6165,
+        "terrain_tpi_1000m": -1.2530000000000001
+      },
+      "dataset_002::site_060": {
+        "capacity": 50.0,
+        "elevation_m": 35.877,
+        "terrain_tpi_1000m": -0.195
+      },
+      "dataset_002::site_061": {
+        "capacity": 50.0,
+        "elevation_m": 35.877,
+        "terrain_tpi_1000m": -0.195
+      },
+      "dataset_002::site_062": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_063": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_064": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_065": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_066": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_067": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_068": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_069": {
+        "capacity": 82.0,
+        "elevation_m": 506.682,
+        "terrain_tpi_1000m": 36.7295
+      },
+      "dataset_002::site_070": {
+        "capacity": 2.3,
+        "elevation_m": 324.254,
+        "terrain_tpi_1000m": 25.467
+      },
+      "dataset_002::site_071": {
+        "capacity": 2.3,
+        "elevation_m": 324.254,
+        "terrain_tpi_1000m": 25.467
+      },
+      "dataset_002::site_072": {
+        "capacity": 2.05,
+        "elevation_m": 141.609,
+        "terrain_tpi_1000m": -6.702
+      },
+      "dataset_002::site_073": {
+        "capacity": 2.05,
+        "elevation_m": 141.609,
+        "terrain_tpi_1000m": -6.702
+      },
+      "dataset_002::site_074": {
+        "capacity": 2.05,
+        "elevation_m": 141.609,
+        "terrain_tpi_1000m": -6.702
+      }
+    }
+  }
+}
